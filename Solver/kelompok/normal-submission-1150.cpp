@@ -345,7 +345,7 @@ struct OrbitSolver {
   }
 
   void search(int row, unsigned cols, unsigned ld, unsigned rd) {
-    if (row == c1Limit_ && (cols & 2u) == 0u) return;
+    if (row == c1Limit && (cols & 2u) == 0u) return;
     if (row == n) {
       emitLeaf();
       return;
